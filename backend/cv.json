@@ -1,0 +1,25 @@
+{
+  "name": "Sudheer Kumar",
+  "skills": [
+    "AWS",
+    "GCP",
+    "Terraform",
+    "Kubernetes",
+    "DevSecOps",
+    "CI/CD",
+    "Docker",
+    "GitLab CI"
+  ],
+  "experience": [
+    {
+      "role": "Cloud & DevOps Manager",
+      "company": "Bandhan AMC",
+      "points": [
+        "Led AWS and GCP cloud migrations",
+        "Implemented DevSecOps pipelines",
+        "Managed Kubernetes clusters",
+        "Automated infra using Terraform"
+      ]
+    }
+  ]
+}
